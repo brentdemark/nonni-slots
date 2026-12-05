@@ -68,12 +68,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn.bonus.waiting { background: rgba(0,0,0,.3); border-color: #ffffff30; font-weight: 600; }
 @keyframes pulse { 50% { transform: scale(1.06); box-shadow: 0 0 18px #ffb347; } }
 
-/* ---------- Layout with ad rails ---------- */
-.layout {
-  display: grid; grid-template-columns: 1fr minmax(0, 1100px) 1fr;
-  gap: 16px; padding: 12px; align-items: start;
-}
-.ad-rail { display: flex; justify-content: center; position: sticky; top: 90px; }
+/* ---------- Layout ---------- */
+.layout { max-width: 1100px; margin: 0 auto; padding: 12px; }
 .stage { min-width: 0; }
 
 /* ---------- Machine ---------- */
@@ -186,17 +182,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn.spin.auto-on { background: linear-gradient(#ffb347, #e8590c); border-color: #ffe3c2; box-shadow: 0 6px 0 #8a3200; }
 .btn.spin.auto-on .spin-label { text-shadow: 0 3px 0 #8a3200; }
 
-/* ---------- Ads ---------- */
-.ad-slot { display: flex; align-items: center; justify-content: center; }
-.ad-160x600 { width: 160px; min-height: 600px; }
-.ad-banner-wrap { margin: 28px auto 0; max-width: 970px; }
-.ad-banner { width: 100%; min-height: 100px; }
-.ad-slot.placeholder {
-  border: 2px dashed #ffffff40; border-radius: 10px; color: #ffffff70; font-size: 14px;
-  background: #00000025;
-}
-.ad-slot.placeholder::before { content: "Ad space"; }
-.ad-slot.empty { display: none; }
 
 .info {
   max-width: 760px; margin: 36px auto 0; padding: 26px 28px;
@@ -265,10 +250,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1400px) {
-  .layout { grid-template-columns: minmax(0, 1fr); }
-  .ad-rail { display: none; }
-}
 @media (max-width: 760px) {
   .topbar { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 8px 10px; }
   .coins { padding: 4px 14px 4px 6px; justify-self: start; }
